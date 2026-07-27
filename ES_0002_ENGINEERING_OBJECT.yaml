@@ -1,0 +1,37 @@
+artifact_type: engineering_statement
+statement:
+  id: ES_0002
+  title: Engineering Object
+  repository: superfluids-guarda
+  status: developing
+  initiated: 2026-07
+statement_text: >
+  Engineering objects develop through increasing specification.
+engineering_object:
+  name: out-of-equilibrium quantum field dynamics
+  current_specification: coherently-coupled sodium superfluid mixtures
+object_sequence:
+  - quantum many-body dynamics
+  - ultracold atomic systems
+  - coherently-coupled superfluid mixtures
+  - effective ferromagnetic field dynamics
+  - first- and second-order quantum phase transitions
+engineering_relationships:
+  specifies:
+    - effective field
+    - measurable field states
+  supports:
+    - engineering paths
+    - engineering constraints
+    - engineering refinements
+development:
+  current:
+    - specify the experimental engineering object
+    - distinguish transition paths
+  next:
+    - record slide-specified apparatus details
+    - identify measured engineering states
+references:
+  - RO_B_ENGINEERING_OBJECT_MAP.md
+  - RO_E_ENGINEERING_SYSTEM_MAP.md
+footer: Admissible generalizations trail leading specifications.

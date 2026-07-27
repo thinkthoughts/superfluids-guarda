@@ -1,0 +1,18 @@
+artifact_type: engineering_statement
+statement:
+  id: ES_0004
+  title: Leading Specifications
+  repository: superfluids-guarda
+  status: candidate
+  initiated: 2026-07
+candidate_specifications:
+  - Coherent coupling specifies an effective ferromagnetic field.
+  - Local population imbalance specifies effective magnetization.
+  - Metastable-state preparation specifies a first-order transition path.
+  - Seeded bubbles specify directly observable local ground-state evolution.
+  - Quench rate constrains domain and defect formation across the second-order transition.
+  - Measured defect density supports Kibble-Zurek scaling tests.
+refinement_rule: >
+  Seminar slides and presentation observations may refine, replace, or reorder
+  candidate specifications without treating the initial scaffold as a conclusion.
+footer: Admissible generalizations trail leading specifications.

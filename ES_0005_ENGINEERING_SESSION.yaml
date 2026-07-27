@@ -1,0 +1,48 @@
+artifact_type: engineering_statement
+statement:
+  id: ES_0005
+  title: Engineering Session
+  repository: superfluids-guarda
+  status: developing
+  initiated: 2026-07
+statement_text: >
+  Engineering sessions develop repository understanding through focused
+  questions, technical observations, leading specifications, and specified next steps.
+engineering_object:
+  name: out-of-equilibrium quantum field dynamics
+  current_specification: coherently-coupled sodium superfluid mixtures
+session:
+  date: 2026-07-28
+  presenter: Giacomo Guarda
+  affiliation: University of Trento
+  title: Out-of-Equilibrium Quantum Field Dynamics in Coherently-Coupled Superfluid Mixtures
+  type: seminar preparation
+  current_focus:
+    - specify the experimental engineering object
+    - map first- and second-order transition paths
+    - identify measurable field states
+    - distinguish metastable decay from seeded-bubble evolution
+    - identify notebook paths without implementing them
+session_inputs:
+  - seminar title and abstract
+  - arXiv:2504.03528v2
+  - seminar slides and observations, pending
+leading_questions:
+  - What experimentally controlled variables specify the effective field?
+  - How is the homogeneous metastable state prepared?
+  - How is the bubble seeded and its initial radius calibrated?
+  - Which measurements distinguish bubble contraction from expansion?
+  - How are domains and defects identified?
+  - Across which quench-rate range is scaling measured?
+  - Which results belong to the cited paper versus newer work?
+next_steps:
+  before_seminar:
+    - initialize repository identity
+    - establish the engineering-object map
+    - retain notebooks as an outline
+  after_seminar:
+    - record apparatus and slide-specific details
+    - refine measured engineering states
+    - separate published and unpublished results
+    - select the leading next artifact
+footer: Admissible generalizations trail leading specifications.

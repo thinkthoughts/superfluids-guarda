@@ -1,0 +1,33 @@
+# Scaffold Manifest
+
+- `.gitignore`
+- `DEV_NOTES.md`
+- `ES_0000_ENGINEERING_STATEMENTS.md`
+- `ES_0001_QUANTUM_FIELD_DYNAMICS.yaml`
+- `ES_0002_ENGINEERING_OBJECT.yaml`
+- `ES_0003_ENGINEERING_PATHS.yaml`
+- `ES_0004_LEADING_SPECIFICATIONS.yaml`
+- `ES_0005_ENGINEERING_SESSION.yaml`
+- `LICENSE`
+- `README.md`
+- `RO_A_READING_ORDER.md`
+- `RO_B_ENGINEERING_OBJECT_MAP.md`
+- `RO_C_ENGINEERING_PATHS.md`
+- `RO_D_REPOSITORY_CONTEXT.md`
+- `RO_E_ENGINEERING_SYSTEM_MAP.md`
+- `RO_F_MEASURED_ENGINEERING_STATES.md`
+- `RO_G_ENGINEERING_CONSTRAINTS.md`
+- `RO_H_ENGINEERING_REFINEMENTS.md`
+- `authors-guarda/README.md`
+- `authors-hawkley/README.md`
+- `docs/seminar/2026-07-28-giacomo-guarda.md`
+- `docs/sources/arxiv-2504-03528v2.md`
+- `engineering_artifacts/engineering_reports/README.md`
+- `engineering_artifacts/figures/README.md`
+- `engineering_artifacts/session_reports/README.md`
+- `notebooks/NOTEBOOK_OUTLINE.md`
+- `notebooks/README.md`
+- `pyproject.toml`
+- `requirements.txt`
+- `src/superfluids_guarda/__init__.py`
+- `tests/README.md`

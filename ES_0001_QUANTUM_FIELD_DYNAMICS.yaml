@@ -1,0 +1,23 @@
+artifact_type: engineering_statement
+statement:
+  id: ES_0001
+  title: Out-of-Equilibrium Quantum Field Dynamics
+  repository: superfluids-guarda
+  status: developing
+  initiated: 2026-07
+statement_text: >
+  Coherent coupling in an extended sodium superfluid mixture specifies
+  observable out-of-equilibrium field dynamics across first- and
+  second-order quantum phase-transition paths.
+engineering_object:
+  name: out-of-equilibrium quantum field dynamics
+  current_specification: coherently-coupled sodium superfluid mixtures
+observable_paths:
+  - first-order transition, metastability, and bubble evolution
+  - second-order transition, domain formation, and defect scaling
+leading_specification: >
+  Controlled coherent coupling specifies measurable effective-field dynamics.
+references:
+  - seminar abstract, Giacomo Guarda, 2026-07-28
+  - arXiv:2504.03528v2
+footer: Admissible generalizations trail leading specifications.

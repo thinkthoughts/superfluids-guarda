@@ -1,0 +1,28 @@
+artifact_type: engineering_statement
+statement:
+  id: ES_0003
+  title: Engineering Paths
+  repository: superfluids-guarda
+  status: developing
+  initiated: 2026-07
+engineering_paths:
+  first_order:
+    sequence:
+      - prepare a homogeneous metastable state
+      - seed a local ground-state bubble
+      - observe contraction, persistence, or expansion
+      - relate evolution to metastability and false-vacuum decay
+  second_order:
+    sequence:
+      - prepare the paramagnetic state
+      - quench across the critical point
+      - observe stochastic domain formation
+      - measure defect density against quench rate
+leading_specification: >
+  Distinct transition paths connect controlled preparation to measurable
+  non-equilibrium field states.
+open_questions:
+  - Which control variable traverses each transition?
+  - How is the seeded bubble initialized and calibrated?
+  - Which observable defines a defect in the experiment?
+footer: Admissible generalizations trail leading specifications.
